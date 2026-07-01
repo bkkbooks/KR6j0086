@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0086/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 受菩提心戒儀
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0915.xml
+    old_id: T18n0915
+hash: sha256:c73d403958490fd93e81d2fb9548e3a14c1bb6f7337b13db846238de7efdb152

@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6j0086/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0086/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 受菩提心戒儀
+  identifiers:
+    krp: KR6j0086
+    cbeta: T18n0915
+    cbeta_old_id: T18n0915
+    authorityid: CA0003172
+    json_key: T0915
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0915.xml
+    old_id: T18n0915
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0086_000-T.yaml, hash: 'sha256:c73d403958490fd93e81d2fb9548e3a14c1bb6f7337b13db846238de7efdb152'}
+  - {seq: 1, filename: KR6j0086_001-T.yaml, hash: 'sha256:cb85504d1c2b305c75cacac7b48adcd9a43d22d1a5d332513a81262001b52fd8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0086_000-T.markers.yaml, hash: 'sha256:74f419de9b7f75b1482cb0097f7d00576b814b6238f1014df4fd93f74871aba2'}
+  - {seq: 1, role: markers, filename: assets/KR6j0086_001-T.markers.yaml, hash: 'sha256:f1f936c937223d292b505eb5db0578928a9d371b1a637c7bc44fc2ba01accd7c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0086_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1178
+  label: 受菩提心戒儀一卷
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0086_T_001-mulu-1
+    span:
+    - body
+    - 651
+    - 651
+  label: 最上乘教受發菩提心戒懺悔文
+  type: mulu
+  level: 1
+hash: sha256:ad061899a3ddf6ac1fcabc421c702717e6a893cf03530ff851f85419cda660b8
