@@ -37,9 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0086_000.yaml, hash: 'sha256:c73d403958490fd93e81d2fb9548e3a14c1bb6f7337b13db846238de7efdb152'}
-  - {seq: 1, filename: KR6j0086_001.yaml, hash: 'sha256:3c6eea11aa4f37fdfa720ef315222e71066011b9174aebbf79b28b96e71ca745'}
+  - {seq: 1, filename: KR6j0086_001.yaml, hash: 'sha256:cb85504d1c2b305c75cacac7b48adcd9a43d22d1a5d332513a81262001b52fd8'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0086_001.markers.yaml, hash: 'sha256:33d0038286d76f1854dc7cc3475efe2e456476456deab071a54929d2e7aced4d'}
+  - {seq: 0, role: markers, filename: assets/KR6j0086_000.markers.yaml, hash: 'sha256:f2e4dfcc9e4b8ea2c8c789f8c3871016c1f1111f2021a6cc0bbf689ae468fe65'}
+  - {seq: 1, role: markers, filename: assets/KR6j0086_001.markers.yaml, hash: 'sha256:a30a86540680b83657071c4453e3c9d4fb9dde4779742de2a66fefbf124a0d84'}
 table_of_contents:
 - ref:
     seq: 1
@@ -61,7 +62,4 @@ table_of_contents:
   label: 最上乘教受發菩提心戒懺悔文
   type: mulu
   level: 1
-hash: sha256:2a9fd4defa2c56efdde0067687614643521d2d3f640bd59ff755ae4393c208fb
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e2dbefccf227607cb08ba3be40241fc131563eb92dffdabe3570a89df110bdfa
